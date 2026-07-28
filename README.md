@@ -1,2 +1,3 @@
-# JackedLlama
-This project aims to bridge the gap between two leading deep learning ecosystems: PyTorch and JAX, by developing a 0.7B parameter Transformer model optimized for distributed training and high-speed inference.
+# AutomotiveLlama
+This project aims to provide an end-to-end pipeline for creating an LLM specialized in the domain-specific usecases such as the automative domain.
+
